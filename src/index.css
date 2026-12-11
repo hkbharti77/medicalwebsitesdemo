@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-deep-emerald: #064E3B;
+  --color-medical-teal: #0D9488;
+  --color-sky-accent: #38BDF8;
+  --color-royal-indigo: #6366F1;
+  --color-mint-glass: #CCFBF1;
+  --color-ice-blue: #F0F9FF;
+  --color-midnight-navy: #0F172A;
+  --color-slate-muted: #64748B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: #0F172A;
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Liquid Glass & Dropmorphism Surfaces */
+.liquid-glass {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.82) 0%,
+    rgba(255, 255, 255, 0.58) 100%
+  );
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  box-shadow:
+    0 12px 36px -12px rgba(6, 78, 59, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.92),
+    inset 0 -1px 0 rgba(15, 23, 42, 0.04);
+}
+
+.liquid-glass-nav {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.88) 0%,
+    rgba(248, 252, 251, 0.78) 100%
+  );
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    0 10px 30px -10px rgba(15, 23, 42, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.clay-card {
+  box-shadow:
+    0 14px 28px -12px rgba(15, 23, 42, 0.1),
+    inset 0 2px 4px rgba(255, 255, 255, 0.95),
+    inset 0 -3px 6px rgba(15, 23, 42, 0.04);
+}
+
+.dew-surface {
+  background: radial-gradient(
+      circle at 18% 12%,
+      rgba(255, 255, 255, 0.92) 0%,
+      rgba(255, 255, 255, 0.62) 55%,
+      rgba(240, 249, 255, 0.56) 100%
+    );
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow:
+    0 16px 40px -16px rgba(13, 148, 136, 0.16),
+    inset 0 1px 1px rgba(255, 255, 255, 0.96);
+}
+
+/* Aurora Background Mesh Gradients */
+.aurora-home {
+  background:
+    radial-gradient(ellipse 68% 58% at 14% 18%, rgba(204, 251, 241, 0.85) 0%, transparent 62%),
+    radial-gradient(ellipse 56% 52% at 86% 24%, rgba(56, 189, 248, 0.22) 0%, transparent 58%),
+    radial-gradient(ellipse 52% 48% at 58% 82%, rgba(13, 148, 136, 0.15) 0%, transparent 64%),
+    linear-gradient(180deg, #F4FDFB 0%, #FFFFFF 100%);
+}
+
+.aurora-medicines {
+  background:
+    radial-gradient(ellipse 62% 54% at 15% 15%, rgba(224, 242, 254, 0.92) 0%, transparent 62%),
+    radial-gradient(ellipse 55% 48% at 88% 28%, rgba(204, 251, 241, 0.65) 0%, transparent 60%),
+    linear-gradient(180deg, #F0F9FF 0%, #FFFFFF 100%);
+}
+
+.aurora-about {
+  background:
+    radial-gradient(ellipse 64% 52% at 18% 18%, rgba(224, 231, 255, 0.85) 0%, transparent 62%),
+    radial-gradient(ellipse 52% 48% at 84% 25%, rgba(204, 251, 241, 0.52) 0%, transparent 58%),
+    linear-gradient(180deg, #F5F7FF 0%, #FFFFFF 100%);
+}
+
+.aurora-compliance {
+  background:
+    radial-gradient(ellipse 64% 55% at 18% 15%, rgba(13, 148, 136, 0.24) 0%, transparent 62%),
+    radial-gradient(ellipse 52% 46% at 85% 24%, rgba(6, 78, 59, 0.34) 0%, transparent 58%),
+    linear-gradient(180deg, #0F172A 0%, #132238 100%);
+}
+
+.aurora-contact {
+  background:
+    radial-gradient(ellipse 64% 56% at 15% 20%, rgba(204, 251, 241, 0.85) 0%, transparent 60%),
+    radial-gradient(ellipse 58% 52% at 86% 24%, rgba(186, 230, 253, 0.72) 0%, transparent 58%),
+    linear-gradient(180deg, #ECFEFF 0%, #FFFFFF 100%);
+}
+
+/* Water Droplet Micro-Accents */
+.water-droplet {
+  background: radial-gradient(
+    circle at 32% 28%,
+    rgba(255, 255, 255, 0.95) 0%,
+    rgba(255, 255, 255, 0.4) 38%,
+    rgba(13, 148, 136, 0.08) 78%,
+    rgba(6, 78, 59, 0.14) 100%
+  );
+  box-shadow:
+    inset -2px -3px 6px rgba(255, 255, 255, 0.85),
+    0 6px 14px -4px rgba(6, 78, 59, 0.16);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Clean print formatting for QR Standee and Sample Licence */
+@media print {
+  header, footer, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+  }
+}

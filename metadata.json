@@ -1,0 +1,6 @@
+{
+  "name": "Aarogya Medical & Pharmacy",
+  "description": "Premium five-page 3D pharmacy demonstration website featuring interactive Three.js medical scenes, searchable medicine catalogue, pharmacist profile, UP FSDA compliance disclosure, QR standee, and AI studio — developed by GyanVaniAI Technologies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
